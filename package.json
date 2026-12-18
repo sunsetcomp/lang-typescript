@@ -1,0 +1,20 @@
+{
+  "name": "lang-typescript",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tiny TypeScript CLI — Sunset Polyglot Showcase",
+  "main": "dist/main.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/main.js",
+    "demo": "node dist/main.js hello Sunset"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sunsetcomp/lang-typescript.git"
+  }
+}
